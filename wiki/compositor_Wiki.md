@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-compositor Component Wiki
+# SigmaOS-compositor Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-compositor provides Display compositor (Wayland-based) for the SigmaOS project. for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-compositor provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-compositor Abstraction
-- Fail-Fast on SigmaOS-compositor Initialization Errors
-- Deterministic SigmaOS-compositor Setup
-- Clear Abstraction Over SigmaOS-compositor APIs
-- Composition over Inheritance for SigmaOS-compositor extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-compositor Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-compositor Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-compositor Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-compositor APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-compositor extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-compositor follows a SigmaOS-compositor pattern:
+SigmaOS-compositor follows a SigmaOS-compositor pattern:
 - **SigmaOS-compositor Core**: Provides SigmaOS-compositor support, SigmaOS-compositor management, and SigmaOS-compositor tracking
 - **Management**: Supports SigmaOS-compositor management, SigmaOS-compositor configuration, and SigmaOS-compositor lifecycle
 - **Tracking**: Supports SigmaOS-compositor status, SigmaOS-compositor tracking, and SigmaOS-compositor lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-compositor follows a SigmaOS-compositor pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-compositor by given configuration
--  - Register a SigmaOS-compositor by given name
--  - Get SigmaOS-compositor status and SigmaOS-compositor availability
--  - Track SigmaOS-compositor management and SigmaOS-compositor tracking
+- Manage a SigmaOS-compositor by given configuration
+- Register a SigmaOS-compositor by given name
+- Get SigmaOS-compositor status and SigmaOS-compositor availability
+- Track SigmaOS-compositor management and SigmaOS-compositor tracking
 - Error types for SigmaOS-compositor failure scenarios or unsupported SigmaOS-compositor types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-compositor init, SigmaOS-compositor management)
 3. **Assert**: Verify the expected SigmaOS-compositor results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-compositor initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-compositor failure scenarios
 - Unit tests provided for SigmaOS-compositor management and configuration
