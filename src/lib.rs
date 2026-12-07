@@ -51,8 +51,6 @@ pub struct Compositor {
     status: ComponentStatus,
 }
 
-pub type compositor = Compositor;
-
 impl Compositor {
     pub fn new(config: Config) -> Self {
         Self {
