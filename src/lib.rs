@@ -78,16 +78,20 @@ impl Compositor {
     pub fn initialize(&mut self) -> Result<()> {
         info!("Initializing SigmaOS-compositor");
         self.status = ComponentStatus::Initializing;
-        
+
         // Initialize logging
         if self.config.debug {
-            let _ = env_logger::Builder::from_env(env_logger::Env::default().default_filter_or("debug"))
-                .try_init();
+            let _ = env_logger::Builder::from_env(
+                env_logger::Env::default().default_filter_or("debug"),
+            )
+            .try_init();
         } else {
-            let _ = env_logger::Builder::from_env(env_logger::Env::default().default_filter_or(&self.config.log_level))
-                .try_init();
+            let _ = env_logger::Builder::from_env(
+                env_logger::Env::default().default_filter_or(&self.config.log_level),
+            )
+            .try_init();
         }
-        
+
         info!("Component configuration: {:?}", self.config);
         self.status = ComponentStatus::Stopped;
         Ok(())
