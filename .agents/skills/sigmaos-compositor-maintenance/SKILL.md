@@ -1,6 +1,6 @@
 ---
 name: sigmaos-compositor-maintenance
-description: Maintain SigmaOS-compositor (system): Display compositor (Wayland-based) for the SigmaOS project.
+description: "Maintain SigmaOS-compositor (system): Display compositor (Wayland-based) for the SigmaOS project."
 ---
 
 # SigmaOS-compositor Maintenance & Parity Skill
