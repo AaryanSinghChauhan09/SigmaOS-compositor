@@ -7,7 +7,7 @@ description = "Display compositor (Wayland-based) for the SigmaOS project."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["compositor", "sigmaos-compositor"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
