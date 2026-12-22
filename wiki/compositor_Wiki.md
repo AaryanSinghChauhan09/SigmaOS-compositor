@@ -4,7 +4,7 @@ Display compositor (Wayland-based) for the SigmaOS project
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `compositor`, `sigmaos-compositor`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
