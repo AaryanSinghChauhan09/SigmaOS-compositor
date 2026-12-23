@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Display compositor (Wayland-based) for the SigmaOS project."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
